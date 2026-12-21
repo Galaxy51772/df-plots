@@ -3,7 +3,8 @@
 }
 
 body {
-  width: 300px;
+  width: 100vw;
+  heigh: 100vh;
   margin: 0;
   padding: 12px;
   background: #2b2b2b;
