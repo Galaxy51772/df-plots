@@ -1,0 +1,125 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  width: 300px;
+  margin: 0;
+  padding: 12px;
+  background: #2b2b2b;
+  color: #eee;
+  font-family: "Oxanium", Verdana;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: 16px;
+  margin: 0 0 10px;
+}
+
+form {
+  display: flex;
+  gap: 5px;
+}
+
+input {
+  min-width: 0;
+  padding: 5px;
+  background: #111;
+  color: #fff;
+  border: 1px solid #777;
+}
+
+#name {
+  flex: 1;
+}
+
+#id {
+  width: 60px;
+}
+
+button {
+  padding: 6px 10px;
+  background: #3E3E3E;
+  color: #fff;
+  border: 2px solid;
+  border-color: #4C4C4C #363636 #363636 #4C4C4C;
+  font-family: "Oxanium", sans-serif;
+  cursor: pointer;
+}
+
+#random,
+#random-fav {
+  width: 100%;
+  margin-top: 6px;
+}
+
+#status {
+  color: #bbb;
+  font-size: 11px;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+li {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.plot {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.plot span {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.plot code {
+  color: #ffff55;
+}
+
+.remove:hover {
+  background: #a33;
+}
+
+#full {
+  display: block;
+  margin-bottom: 8px;
+  color: #9cf;
+}
+
+/* full screen tab */
+@media (min-width: 500px) {
+  body {
+    width: auto;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    font-size: 16px;
+  }
+
+  h1 { font-size: 28px; }
+  #full { display: none; }
+  input, button { font-size: 16px; padding: 10px 14px; }
+  #id { width: 110px; }
+  #status { font-size: 14px; }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 10px;
+    max-height: none;
+  }
+
+  li { margin: 0; }
+}
