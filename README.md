@@ -2,7 +2,7 @@
 
 A Chrome extension that saves your favorite DiamondFire plots and copies their `/join` command.
 
-This is an unofficial fan project, not affiliated with DiamondFire.
+This is an unofficial fan project, not affiliated with DiamondFire or Microsoft.
 
 ## Features
 
