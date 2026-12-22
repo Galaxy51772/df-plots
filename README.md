@@ -1,4 +1,4 @@
-# DiamondFire Plot Favorites
+# DiamondFire Plots
 
 A Chrome extension that saves your favorite DiamondFire plots and copies their `/join` command.
 
